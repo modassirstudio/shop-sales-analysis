@@ -4,7 +4,7 @@ This folder contains weekly sales data and reports for 2026.
 
 ## Folder Structure
 
-- **Week-1 to Week-7:** Weekly sales data and analysis.
+- **Week-1 to Week-8:** Weekly sales data and analysis.
 - **Excel:** Excel files used for data management and analysis.
 
 ## Purpose
